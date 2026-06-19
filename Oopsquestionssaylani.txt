@@ -1,0 +1,350 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "1a74d822-3251-4542-93ff-012ad94748f3",
+   "metadata": {},
+   "source": [
+    "# Object Oriented Programming (OOP) - Practice Questions"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c8c5cf57-57f3-4f3c-be67-965e454ae228",
+   "metadata": {},
+   "source": [
+    "1. Create a class 'BankAccount' with attributes account holder name, account number, and\n",
+    "balance. Add methods for deposit and withdrawal. Implement logic to prevent withdrawal if balance\n",
+    "is insufficient."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "9e1786bd-6bcd-47c0-8787-24560abd6c13",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "cbdc8f99-ba00-448e-852c-0c1ba8281d92",
+   "metadata": {},
+   "source": [
+    "2. Design a class 'Student' with attributes name and marks. Create a method to calculate grade\n",
+    "based on marks using conditions (A, B, C, Fail)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1ae1afe7-fa6a-4e94-9038-3d427b1bac2f",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a06a3519-2f24-44f7-b7a4-4886566d85fa",
+   "metadata": {},
+   "source": [
+    "3. Create a class 'ElectricityBill' for a KE-electric consumer. Include units consumed and calculate\n",
+    "bill based on slab rates (e.g., different price per unit for different ranges)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "72853e43-8e8e-4be7-b74b-070462c1fd98",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "dccbad38-8db6-41ec-acc8-af44dc57119c",
+   "metadata": {},
+   "source": [
+    "4. Design a class 'Vehicle' and create subclasses 'Car' and 'Bike'. Override a method\n",
+    "'start_engine()' differently in each subclass to demonstrate polymorphism."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "ea7de3af-1ead-4d05-b9ca-113123379c70",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "fec16751-8cc6-41fe-b382-c6354b9f6ad6",
+   "metadata": {},
+   "source": [
+    "5. Create a class 'Employee' with basic salary. Add a method to calculate total salary including\n",
+    "bonus (10%) and tax deduction (5%)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "4088e0a6-aa3f-4bf8-b109-9dcae84fdf99",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6682e615-c64b-4e1f-b727-fb3e3c6ec730",
+   "metadata": {},
+   "source": [
+    "6. Design an abstract class 'Shape' with a method 'area()'. Create subclasses 'Circle' and\n",
+    "'Rectangle' and implement area calculation logic."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "2d1b51a9-35b7-4cc9-9980-6c7507e97751",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e599eee9-56b2-4c86-b679-168deb59b6d7",
+   "metadata": {},
+   "source": [
+    "7. Create a class 'HospitalPatient' with attributes name, age, and disease. Add a method to\n",
+    "determine priority (Emergency if age > 60 or serious disease)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "f310285b-b220-46ab-8c92-2a443dde3db5",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4f4d09ed-c1be-46ad-98d7-679128267daf",
+   "metadata": {},
+   "source": [
+    "8. Build a class 'ShoppingCart' where user can add items with price. Implement logic to calculate\n",
+    "total bill and apply discount if total exceeds a certain amount."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b1645162-e05a-425d-b3e2-dc99939c0fdb",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "733c3de7-ff95-4cca-b5c0-f1a36d9ea5b3",
+   "metadata": {},
+   "source": [
+    "9. Create a class 'MobilePhone' with private attribute battery percentage. Use getter and setter\n",
+    "methods to update battery with validation (0â€“100 only)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "990f982a-e802-4de6-9692-cfb5cbbb1478",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "2eef300b-3785-45f0-ad5b-ff417b8d54e6",
+   "metadata": {},
+   "source": [
+    "10. Design a class 'Library' where users can borrow and return books. Add logic to check\n",
+    "availability before issuing a book."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c1ffd0ce-6444-445c-9053-0c58d16fd2dd",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "raw",
+   "id": "e83c917c",
+   "metadata": {},
+   "source": [
+    "Write a Python program that creates a class called Bank with properties for\n",
+    "bank names and branches. Include methods to add a branch, remove a branch,\n",
+    "and display all branches. Create an instance of the Bank class and perform\n",
+    "operations to add and remove branches."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b0130980",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "raw",
+   "id": "c148692f",
+   "metadata": {},
+   "source": [
+    "Write a Python program that creates a class called University with properties\n",
+    "for university name and departments. Include methods to add a department,\n",
+    "remove a department, and display all departments. Create an instance of the\n",
+    "University class and add and remove departments."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "3e6c236d",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "raw",
+   "id": "0988ee86",
+   "metadata": {},
+   "source": [
+    "Write a Python program that creates a class called 'Shape' with a method to\n",
+    "calculate the area. Create two subclasses, 'Circle' and 'Triangle', that inherit from\n",
+    "the 'Shape' class and override the area calculation method. Create an instance of\n",
+    "the 'Circle' class and calculate its area. Similarly, do the same for the 'Triangle'\n",
+    "class."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "f163e8eb",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "raw",
+   "id": "df01bde3-dc7d-4d70-bb7e-aa5ac4ff2c01",
+   "metadata": {},
+   "source": [
+    "#### 11.Create a Python program using OOP Design an airline reservation system.\n",
+    "\n",
+    "Requirements:\n",
+    "1.Create abstract class Flight\n",
+    "2.Subclasses: Economy, Business, FirstClass\n",
+    "3.Use encapsulation for ticket price\n",
+    "4.Apply discount (children & senior citizens)\n",
+    "5.Add seat availability system\n",
+    "6.Create Passenger booking system\n",
+    "7.Add payment + installment option\n",
+    "8.Apply airport tax (12%)\n",
+    "9.Generate ticket with unique Booking ID\n",
+    "10.Save booking data in file"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "ecfdb552-8970-49bb-a6e2-0ae1d34e3a78",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "raw",
+   "id": "c9267660-8842-4c23-b051-22e3c366b681",
+   "metadata": {},
+   "source": [
+    "11.Create a Python program using OOP concepts for a shop that sells AC, Refrigerator, and Washing\n",
+    "Machine. Your program must follow real shop flow where customer selects products and system\n",
+    "generates invoice.\n",
+    "Requirements:\n",
+    "1. Create abstract class Product\n",
+    "2. Create subclasses: AC, Refrigerator, WashingMachine\n",
+    "3. Use encapsulation for price\n",
+    "4. Apply discount based on conditions\n",
+    "5. Add stock system (no purchase if stock is 0)\n",
+    "6. Create Customer class with cart\n",
+    "7. Add Payment and Installment system\n",
+    "8. Add 18% tax\n",
+    "9. Generate Invoice with UUID\n",
+    "10. Save record in text file"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "58691549-59f3-49fa-a4c3-e9afb698cb60",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "raw",
+   "id": "ad5159a6-3436-4726-b07c-140bf3342516",
+   "metadata": {
+    "vscode": {
+     "languageId": "raw"
+    }
+   },
+   "source": [
+    "12.Create a Python program using OOP concepts for an online food ordering system.\n",
+    "\n",
+    "1.Create an abstract class FoodItem\n",
+    "2.Create subclasses: Pizza, Burger, Drink\n",
+    "3.Use encapsulation for price and quantity\n",
+    "4.Apply discount (10% if total bill > 2000)\n",
+    "5.Add availability system (cannot order if item is unavailable)\n",
+    "6.Create Customer class with cart functionality\n",
+    "7.Add payment methods (Cash / Card / Wallet)\n",
+    "8.Apply 18% tax on total bill\n",
+    "9.Generate invoice with unique Order ID\n",
+    "10.Save order details in a text file"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "ef16faa7-c3f5-4904-a8b2-e9d2389f5ea8",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.9.13"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
